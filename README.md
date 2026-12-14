@@ -92,4 +92,10 @@ First run (Dec 2026, LLM-judged): **0.85 with the skill, 0.33 without.** Without
 - Also shaped by the [Karpathy-inspired coding guidelines](https://github.com/multica-ai/andrej-karpathy-skills) (surface assumptions, verify every step, change only what the goal needs) and the [autoresearch](https://github.com/karpathy/autoresearch) loop (change, measure, keep or kill, log).
 - RevOps definitions and levers draw on practitioner knowledge, including [B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills) (MIT), paraphrased.
 
-See [NOTICE](NOTICE). MIT © Mateusz Gryc
+See [NOTICE](NOTICE).
+
+## Author
+
+Made by **Mateusz (Matt) Gryc**. Got a result with it, or an idea for the next GTM skill? Find me on X [@mattgryc](https://x.com/mattgryc) or [LinkedIn](https://www.linkedin.com/in/mateuszgryc/).
+
+MIT © Mateusz (Matt) Gryc

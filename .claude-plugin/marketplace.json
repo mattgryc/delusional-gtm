@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "delusional-gtm",
   "owner": {
-    "name": "Mateusz Gryc",
+    "name": "Mateusz (Matt) Gryc",
     "url": "https://github.com/mattgryc"
   },
   "metadata": {
@@ -19,7 +19,8 @@
       "description": "Turns tame GTM prompts into 10x targets with frozen metric definitions, the cheat named and banned (with a counter-metric), and proof bars that survive small samples. Rewrites the prompt and stops; never sends or edits anything.",
       "version": "0.2.0",
       "author": {
-        "name": "Mateusz Gryc"
+        "name": "Mateusz (Matt) Gryc",
+        "url": "https://github.com/mattgryc"
       },
       "license": "MIT",
       "homepage": "https://github.com/mattgryc/delusional-gtm/tree/main/be-delusional-gtm",
