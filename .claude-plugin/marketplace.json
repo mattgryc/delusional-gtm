@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "delusional-gtm",
+  "owner": {
+    "name": "Mateusz Gryc",
+    "url": "https://github.com/grycmateusz"
+  },
+  "metadata": {
+    "description": "Claude skills for GTM engineers, RevOps and sales leaders."
+  },
+  "plugins": [
+    {
+      "name": "be-delusional-gtm",
+      "source": "./be-delusional-gtm",
+      "strict": false,
+      "skills": ["./"],
+      "description": "Turns tame GTM prompts into 10x targets with hard guardrails (deliverability, CRM data, frozen metric definitions) and proof bars that survive small samples. Rewrites the prompt and stops; never sends or edits anything.",
+      "version": "0.1.0",
+      "author": { "name": "Mateusz Gryc" },
+      "license": "MIT",
+      "homepage": "https://github.com/grycmateusz/delusional-gtm/tree/main/be-delusional-gtm",
+      "keywords": ["gtm", "revops", "sales", "outbound", "prompting", "skills"],
+      "category": "productivity"
+    }
+  ]
+}
