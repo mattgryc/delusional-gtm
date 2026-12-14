@@ -28,7 +28,7 @@ Claude: Assumptions: meeting = held and accepted by an AE; last 90 days; CRM.
 **Claude Code**
 
 ```
-/plugin marketplace add grycmateusz/delusional-gtm
+/plugin marketplace add mattgryc/delusional-gtm
 /plugin install be-delusional-gtm@delusional-gtm
 ```
 
