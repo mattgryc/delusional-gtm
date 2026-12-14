@@ -2,6 +2,8 @@
 
 **A Claude skill that makes your GTM prompts 10x more ambitious, and bans the cheats that would fake the result.**
 
+<p align="center"><img src="assets/card.png" width="520" alt="A tame prompt becomes a lever, a banned cheat and a proof bar"></p>
+
 **`/be-delusional-gtm`** takes a tame GTM ask. It returns a 10x target with frozen definitions, the cheat that target invites (banned, with a counter-metric that would expose it), and a proof bar that holds up on small samples and slow feedback. Then it rewrites your prompt and stops.
 
 ```
@@ -81,6 +83,8 @@ The skill ships with 14 eval cases in [`be-delusional-gtm/evals/`](be-delusional
 ```
 claude plugin eval ./be-delusional-gtm --ablation with-without --runs 1 -j 2
 ```
+
+First run (Dec 2026, LLM-judged): **0.85 with the skill, 0.33 without.** Without it, Claude names no cheat and no counter-metric, and invents benchmarks.
 
 ## Credits
 
