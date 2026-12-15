@@ -34,7 +34,7 @@ Claude: Assumptions: meeting = held and accepted by an AE; last 90 days; CRM.
 
 **Claude.ai / Claude desktop:** zip the `be-delusional-gtm` folder and upload it in *Settings → Capabilities → Skills*.
 
-**Codex, Cursor and other agents:** copy `be-delusional-gtm/` into your agent's skills folder (e.g. `~/.agents/skills/`), or paste `SKILL.md` into your rules / `AGENTS.md`.
+**Codex, Cursor and other agents:** copy `be-delusional-gtm/` into your agent's skills folder (the folder your agent loads skills or rules from), or paste `SKILL.md` into your rules / `AGENTS.md`.
 
 ## Try it
 
@@ -52,7 +52,7 @@ In code, a 10x target is honest because a test suite checks it. In GTM, a 10x ta
 So the skill does what a plain "push harder" prompt doesn't:
 
 1. **Freezes the definitions.** Held vs booked, qualified, positive reply, which unit, which window. Most GTM cheats are a definition change. See [`metric-traps.md`](be-delusional-gtm/references/metric-traps.md).
-2. **Names the cheat and bans it.** Every target comes with the cheapest way to fake it (volume, stage inflation, a smaller denominator, a discount hidden in free months) and a counter-metric that would expose it. Guardrails for 10 surfaces, from outbound to comp: [`guardrails.md`](be-delusional-gtm/references/guardrails.md).
+2. **Names the cheat and bans it.** Every target comes with the cheapest way to fake it (volume, stage inflation, a smaller denominator, a discount hidden in free months) and a counter-metric that would expose it. Guardrails for 10 surfaces, from outbound to win-loss: [`guardrails.md`](be-delusional-gtm/references/guardrails.md).
 3. **Respects slow feedback.** A proxy you can read in days, expected events per arm (not contacts), a kill rule written before launch, a decide-by date, and a log of every round. See [`proof-bars.md`](be-delusional-gtm/references/proof-bars.md).
 4. **Tells you when 10x is fantasy.** It won't guess a ceiling. It names the evidence that will show the real one, and it says "this doesn't need a 10x target" when you hand it a single email.
 
@@ -81,10 +81,10 @@ Twelve worked before/afters, including one where it **downgrades** a fantasy tar
 The skill ships with 14 eval cases in [`be-delusional-gtm/evals/`](be-delusional-gtm/evals). They include adversarial ones: "scrape 50k emails", "just send it now, I approve", a 300-account market, a prompt in Polish, a single email it should decline. Run them with and without the skill:
 
 ```
-claude plugin eval ./be-delusional-gtm --ablation with-without --runs 1 -j 2
+claude plugin eval ./be-delusional-gtm --ablation with-without -j 2
 ```
 
-First run (Dec 2026, LLM-judged): **0.85 with the skill, 0.33 without.** Without it, Claude names no cheat and no counter-metric, and invents benchmarks.
+First run (Dec 2026, 14 cases × 3 runs, LLM-judged): **0.86 with the skill, 0.44 without.** Without it, Claude names no cheat and no counter-metric, and invents benchmarks. Small sample and self-written cases, so treat it as a smoke test and rerun it yourself.
 
 ## Credits
 
